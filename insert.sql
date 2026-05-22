@@ -1,0 +1,10 @@
+INSERT INTO `products` (`id`, `title`, `description`, `price`, `category`, `image`, `status`, `created_at`) VALUES
+(1, 'Mechanics of Materials', 'A comprehensive guide by Dr. B.C. Punmia covering stress, strain, and structural components. Essential for Civil and Mechanical engineering students.', 49.99, 'book', 'b1.jpeg', 'active', NOW()),
+(2, 'Properties of Concrete (5th Edition)', 'The classic reference book by A.M. Neville. Detailed scientific look at cement, aggregates, strength, and durability of concrete.', 99.99, 'book', 'b2.jpeg', 'active', NOW()),
+(3, 'Experiment Design for Civil Engineering', 'Written by Francis J. Hopcroft, this book focuses on practical methods and examples for lab reports and experimental variables.', 39.99, 'book', 'b3.jpeg', 'active', NOW()),
+(4, 'Strength of Materials', 'A student-friendly textbook by R.K. Rajput featuring systematic practice problems and theory for engineering exams.', 29.99, 'book', 'b4.jpeg', 'active', NOW()),
+(5, 'Diploma Engineering Admission Coaching', 'Specialized admission preparation for Polytechnic, Textile, and Marine institutes for SSC examinees. Pay after admission.', 149.99, 'course', 'c1.jpeg', 'active', NOW()),
+(6, 'HSE/Safety Professional Courses', 'Professional certifications including IOSH-MS (UK) and EOSH Fire Safety Management. Special combo discount available.', 119.99, 'course', 'c2.jpeg', 'active', NOW()),
+(7, 'Technical & Design Courses', 'Master Architectural/Structural drawing in AutoCAD, 3DS MAX Animation, and Building Estimation & Costing.', 99.99, 'course', 'c3.jpeg', 'active', NOW()),
+(8, 'Building Technology & Ideas', 'Premier consultancy for residential and commercial design, ISO-certified structural engineering, and planning.', 59.99, 'consultancy', 'popup 1.jpg', 'active', NOW()),
+(9, 'Project Management Consultancy', 'Expert management for construction sites, focusing on scheduling, budgeting, quality control, and safety oversight.', 99.99, 'consultancy', 'popup 2.jpg', 'active', NOW());
